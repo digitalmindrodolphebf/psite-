@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Téléchargement automatique</title>
+</head>
+<body>
+  <p>Téléchargement en cours...</p>
+
+  <script>
+    const fileUrl = "https://drive.google.com/uc?export=download&id=1VbbYUZCgKDzxkPSy25SnE6CmpmNA3nSW";
+
+    const a = document.createElement('a');
+    a.href = fileUrl;
+    a.download = "";
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  </script>
+</body>
+</html>
